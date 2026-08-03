@@ -1,0 +1,4432 @@
+{
+  "code": "C-0301",
+  "name": "廢液閃火點小於60℃（不包含乙醇體積濃度小於24%之酒類廢棄物）",
+  "total_facilities": 611,
+  "total_capacity": 1875692.1999999997,
+  "cities": [
+    {
+      "county": "桃園市",
+      "facilities": [
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H4211018",
+          "name": "宇宣實業有限公司",
+          "capacity": 1200.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H4216200",
+          "name": "宏揚環保工程有限公司",
+          "capacity": 450.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H4295112",
+          "name": "新吉興業社",
+          "capacity": 1400.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H42A3214",
+          "name": "直原生物科技有限公司",
+          "capacity": 113.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H42A5785",
+          "name": "國紘科技有限公司",
+          "capacity": 235.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H42A9143",
+          "name": "展陽環保科技有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H42B5237",
+          "name": "九如環境工程有限公司",
+          "capacity": 670.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H42C0709",
+          "name": "泓亞科技有限公司",
+          "capacity": 3500.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H42C2636",
+          "name": "詠勝環保有限公司",
+          "capacity": 700.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H42C5175",
+          "name": "創強達有限公司",
+          "capacity": 400.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H42C5333",
+          "name": "宇揚環保科技有限公司",
+          "capacity": 3000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H42C5808",
+          "name": "群倉環保科技有限公司",
+          "capacity": 250.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H42D0835",
+          "name": "世唯環保有限公司",
+          "capacity": 15000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H42D3720",
+          "name": "藍海環保科技股份有限公司",
+          "capacity": 129.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H42D4857",
+          "name": "群玉有限公司",
+          "capacity": 200.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H42D5211",
+          "name": "詠太環保科技股份有限公司",
+          "capacity": 4000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H42D5261",
+          "name": "合穎企業有限公司",
+          "capacity": 400.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H42D6170",
+          "name": "晟閎環保有限公司",
+          "capacity": 2400.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H42E1325",
+          "name": "新禾環保科技股份有限公司",
+          "capacity": 1400.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H42E1365",
+          "name": "吉富環保科技有限公司",
+          "capacity": 2500.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H42E1840",
+          "name": "上新環保工程有限公司",
+          "capacity": 1000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H4311960",
+          "name": "亞鉅芯國際股份有限公司",
+          "capacity": 50.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H4313786",
+          "name": "工源工程有限公司",
+          "capacity": 5000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H4313973",
+          "name": "鉅揚環保工程有限公司",
+          "capacity": 820.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43A1619",
+          "name": "宏容環保科技股份有限公司中壢分公司",
+          "capacity": 600.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43A6659",
+          "name": "中晶企業有限公司",
+          "capacity": 717.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43A7657",
+          "name": "立蓮股份有限公司",
+          "capacity": 1829.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43A7667",
+          "name": "鼎壢環保科技股份有限公司",
+          "capacity": 4900.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43A8784",
+          "name": "集益環保事業股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43B4254",
+          "name": "坤揚環保實業有限公司",
+          "capacity": 1000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43B5896",
+          "name": "翔耀環保科技股份有限公司",
+          "capacity": 1100.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43B8404",
+          "name": "峰碩企業有限公司",
+          "capacity": 1300.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43B9650",
+          "name": "欣鉅展環保有限公司",
+          "capacity": 5100.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43C0160",
+          "name": "元琦企業有限公司",
+          "capacity": 1090.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43C2809",
+          "name": "川綸通運企業有限公司",
+          "capacity": 3054.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43C7067",
+          "name": "郁伍企業有限公司",
+          "capacity": 7000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43C7740",
+          "name": "申山工程企業有限公司",
+          "capacity": 5000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43C9845",
+          "name": "承頡股份有限公司",
+          "capacity": 2275.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43D0711",
+          "name": "冠衡環保有限公司",
+          "capacity": 120.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43D2757",
+          "name": "台冠塑膠有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43D6769",
+          "name": "致源科技股份有限公司",
+          "capacity": 450.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43E4136",
+          "name": "綵翊科技股份有限公司",
+          "capacity": 86.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43E4651",
+          "name": "楷淯科技環保有限公司",
+          "capacity": 1200.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43E6271",
+          "name": "銘皇環保科技有限公司",
+          "capacity": 1500.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43E6736",
+          "name": "名翃企業有限公司",
+          "capacity": 340.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43F1367",
+          "name": "翰昇興業有限公司",
+          "capacity": 2100.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43F4381",
+          "name": "康台環保有限公司",
+          "capacity": 1000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43F4559",
+          "name": "活力多通運行",
+          "capacity": 1668.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43F6139",
+          "name": "旭曜環保科技有限公司",
+          "capacity": 1600.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43F6812",
+          "name": "太陽環保股份有限公司",
+          "capacity": 5000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43F6822",
+          "name": "現代資源股份有限公司",
+          "capacity": 70.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H43F9153",
+          "name": "積優國際企業有限公司",
+          "capacity": 740.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H4406419",
+          "name": "宏邦國際興業有限公司",
+          "capacity": 1500.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H44A6149",
+          "name": "品祐科技有限公司",
+          "capacity": 300.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H44B4625",
+          "name": "宥廷工程有限公司",
+          "capacity": 17.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H4590023",
+          "name": "宣浩實業有限公司",
+          "capacity": 1500.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H45A7449",
+          "name": "沅順物流有限公司",
+          "capacity": 800.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H45B3098",
+          "name": "迪耐環保有限公司",
+          "capacity": 510.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H45C1108",
+          "name": "保威有限公司",
+          "capacity": 1084.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H45C7720",
+          "name": "富碩興業有限公司",
+          "capacity": 5000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H4610360",
+          "name": "上代有限公司",
+          "capacity": 3300.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H46A0141",
+          "name": "順銅資源回收有限公司",
+          "capacity": 1979.9
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H46A1981",
+          "name": "偉浩資源再生股份有限公司",
+          "capacity": 232.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H46A2761",
+          "name": "達清環保企業股份有限公司",
+          "capacity": 41832.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H46A4509",
+          "name": "達欣環保企業有限公司",
+          "capacity": 180.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H46A5864",
+          "name": "上源環保企業有限公司",
+          "capacity": 1200.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H46A6119",
+          "name": "千澔環保工程興業有限公司",
+          "capacity": 14753.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H46A8511",
+          "name": "全勝鴻實業有限公司",
+          "capacity": 5000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H46B1067",
+          "name": "固邦環保有限公司",
+          "capacity": 70.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H46B2827",
+          "name": "金百威有限公司",
+          "capacity": 1800.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H46B5049",
+          "name": "昌利科技有限公司",
+          "capacity": 1754.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H46B9873",
+          "name": "泳霖環保企業有限公司",
+          "capacity": 2800.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H46C1074",
+          "name": "友朕企業有限公司",
+          "capacity": 700.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H46C2329",
+          "name": "環塑股份有限公司",
+          "capacity": 1090.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H46C2933",
+          "name": "星宇物流有限公司",
+          "capacity": 2000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H46C5165",
+          "name": "宸羽環保科技有限公司",
+          "capacity": 5500.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H46C6371",
+          "name": "穩勝資源有限公司",
+          "capacity": 6800.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H46C7151",
+          "name": "實品股份有限公司",
+          "capacity": 1800.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H46C9602",
+          "name": "漢諦塑膠有限公司",
+          "capacity": 500.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H4702630",
+          "name": "順倉股份有限公司",
+          "capacity": 2350.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H47A3249",
+          "name": "永源化工原料股份有限公司",
+          "capacity": 5000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H47A4801",
+          "name": "廣合事業有限公司",
+          "capacity": 2500.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H47A5512",
+          "name": "欣偉科技股份有限公司",
+          "capacity": 530.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H47A6807",
+          "name": "綠盟興業有限公司",
+          "capacity": 2300.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H47B2030",
+          "name": "德蔚環保有限公司",
+          "capacity": 580.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H47B2060",
+          "name": "宏恩環保科技有限公司",
+          "capacity": 700.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H47B3157",
+          "name": "翊祥工程有限公司",
+          "capacity": 8000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H47B4571",
+          "name": "日祿環保有限公司",
+          "capacity": 2300.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H47B5232",
+          "name": "百岳通運有限公司",
+          "capacity": 650.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H47C1881",
+          "name": "一元成生活環保科技有限公司",
+          "capacity": 1700.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H47C5239",
+          "name": "皓偉資源科技有限公司",
+          "capacity": 1750.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H47D1452",
+          "name": "新曜永續科技有限公司",
+          "capacity": 5000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H48A4876",
+          "name": "元我科技有限公司",
+          "capacity": 58.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H48B2213",
+          "name": "富豐環保企業有限公司",
+          "capacity": 1000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H48B5752",
+          "name": "豐帆實業有限公司",
+          "capacity": 525.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H48C6866",
+          "name": "華茂資源回收科技股份有限公司",
+          "capacity": 2000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H49B6131",
+          "name": "增明環保工程事業有限公司",
+          "capacity": 16000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H49B6458",
+          "name": "元鼎環保企業有限公司",
+          "capacity": 300.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H49B8315",
+          "name": "晟誠環保有限公司",
+          "capacity": 10000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H49C0348",
+          "name": "海宏科技有限公司",
+          "capacity": 800.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H49C1821",
+          "name": "華盛環保有限公司",
+          "capacity": 4990.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H49C2047",
+          "name": "泳元有限公司",
+          "capacity": 2400.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H49C4162",
+          "name": "進田企業有限公司",
+          "capacity": 1656.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H5008195",
+          "name": "萬順顧問開發有限公司",
+          "capacity": 3307.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H50A2012",
+          "name": "偉澤環保科技有限公司",
+          "capacity": 290.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H50A8129",
+          "name": "回源股份有限公司",
+          "capacity": 9800.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H50A8713",
+          "name": "禎祥環保科技有限公司",
+          "capacity": 1233.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H50B3859",
+          "name": "又任綠能有限公司",
+          "capacity": 600.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H50B9421",
+          "name": "恩睿環保顧問有限公司",
+          "capacity": 120.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H50C1454",
+          "name": "銳思克環保有限公司",
+          "capacity": 3900.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H51A0893",
+          "name": "樺欣環保工程有限公司",
+          "capacity": 500.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H51A1009",
+          "name": "艾力克環保有限公司",
+          "capacity": 3800.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H51A5932",
+          "name": "松秦股份有限公司",
+          "capacity": 10000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H51B0385",
+          "name": "貴研實業有限公司",
+          "capacity": 1200.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H51B1145",
+          "name": "永大環保科技有限公司",
+          "capacity": 7679.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H51B6076",
+          "name": "普普有限公司",
+          "capacity": 80.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H51B6294",
+          "name": "鴻億綠能有限公司",
+          "capacity": 300.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H51B7282",
+          "name": "存益環保科技有限公司",
+          "capacity": 300.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H51B7331",
+          "name": "友邦環保有限公司",
+          "capacity": 1200.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H51B7915",
+          "name": "鈜開環保科技有限公司",
+          "capacity": 2190.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H51C4057",
+          "name": "鑫辰環保科技有限公司",
+          "capacity": 3673.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H5201141",
+          "name": "易增股份有限公司",
+          "capacity": 5000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H52A0541",
+          "name": "明薘企業有限公司",
+          "capacity": 950.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H52A8456",
+          "name": "利浦環保工程有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H5308994",
+          "name": "萬積科技股份有限公司",
+          "capacity": 9000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H5380263",
+          "name": "台清股份有限公司觀音廠",
+          "capacity": 3000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H5380423",
+          "name": "東鋐國際股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H53A0249",
+          "name": "佶鼎科技股份有限公司桃園分公司",
+          "capacity": 7290.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H53A0279",
+          "name": "中台資源科技股份有限公司二廠",
+          "capacity": 2390.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H53A0714",
+          "name": "東達工業股份有限公司",
+          "capacity": 11650.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H53A5952",
+          "name": "觩硍環保有限公司",
+          "capacity": 936.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H53A6128",
+          "name": "佳龍科技工程股份有限公司",
+          "capacity": 1200.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H53A6722",
+          "name": "冠柏環保科技有限公司",
+          "capacity": 1500.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H53A9607",
+          "name": "華寶碳循環材料股份有限公司",
+          "capacity": 500.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H53B0860",
+          "name": "良衛環保工程股份有限公司",
+          "capacity": 1467.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H53B1313",
+          "name": "東潁有限公司",
+          "capacity": 900.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H53B2153",
+          "name": "禾豐環境企業有限公司",
+          "capacity": 1500.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H53B4129",
+          "name": "鉅錩國際開發有限公司",
+          "capacity": 8250.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H53B7955",
+          "name": "迅泓錫業有限公司",
+          "capacity": 100.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H53C0075",
+          "name": "嘉德技術顧問股份有限公司",
+          "capacity": 800.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H53C2625",
+          "name": "嬡麗渼環境有限公司",
+          "capacity": 800.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H53C6221",
+          "name": "富立達環保股份有限公司",
+          "capacity": 20000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H53C8702",
+          "name": "賀鋼有限公司",
+          "capacity": 1600.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H53C8792",
+          "name": "利津實業有限公司",
+          "capacity": 2550.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H53C9849",
+          "name": "潔克永續資源有限公司",
+          "capacity": 5000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H53D1634",
+          "name": "廣青環保科技股份有限公司",
+          "capacity": 10370.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "H53D1882",
+          "name": "鼎勝環境顧問有限公司",
+          "capacity": 692.0
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H4313704",
+          "name": "福泰多科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H43B3018",
+          "name": "東泰興實業股份有限公司中壢廠",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H4406302",
+          "name": "基榮實業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H44B2708",
+          "name": "岦誼股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H4595297",
+          "name": "清淨國際興業有限公司楊梅廠",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H45A4603",
+          "name": "中能再生科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H45A8368",
+          "name": "前靳有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H46A4509",
+          "name": "達欣環保企業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H46B1285",
+          "name": "宇宣實業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H4702630",
+          "name": "順倉股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H4702676",
+          "name": "永源化工原料股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H4705944",
+          "name": "炯鼎發能源科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H47A0611",
+          "name": "欣偉科技股份有限公司二廠",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H47A1510",
+          "name": "瑞軒金屬企業有限公司大園廠",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H47A2271",
+          "name": "明僑實業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H47A4643",
+          "name": "毅川企業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H47C2126",
+          "name": "運博開發有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H47C2136",
+          "name": "友證股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H5008195",
+          "name": "萬順顧問開發有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H50A0204",
+          "name": "廣福豐環保科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H5107764",
+          "name": "營豐環保工程有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H5201141",
+          "name": "易增股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H5204795",
+          "name": "銅鼎企業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H52A0056",
+          "name": "常盛鋁業股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H52A0214",
+          "name": "鼎立環保工程股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H52A2824",
+          "name": "翊昇實業股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H52A2854",
+          "name": "寶潔能工業股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H5302607",
+          "name": "利津實業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H5303220",
+          "name": "佳龍科技工程股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H5303588",
+          "name": "侑晉科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H5307933",
+          "name": "佶鼎科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H5308645",
+          "name": "絃瑞科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H5308896",
+          "name": "揚堡實業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H5308994",
+          "name": "萬積科技股份有限公司桃園分公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H5380236",
+          "name": "勁錸科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H5380263",
+          "name": "台清股份有限公司觀音廠",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H5388018",
+          "name": "堡富興業股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H5389131",
+          "name": "弘馳股份有限公司桃園環科廠",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H5389140",
+          "name": "中德開發科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53A0279",
+          "name": "中台資源科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53A0704",
+          "name": "嘉德創資源股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53A2007",
+          "name": "日環股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53A2611",
+          "name": "同開科技工程股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53A3342",
+          "name": "秀霖環境科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53A3827",
+          "name": "協裕環保股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53A4023",
+          "name": "中台資源科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53A5071",
+          "name": "冠昇環宇股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53A6128",
+          "name": "佳龍科技工程股份有限公司環科廠",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53A6297",
+          "name": "岦陞股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53A6564",
+          "name": "嘉德技術開發股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53A6722",
+          "name": "冠柏環保科技有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53A6821",
+          "name": "尚達化工科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53A7631",
+          "name": "力綠環保科技有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53A8302",
+          "name": "昇廣環保工業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53B0395",
+          "name": "台鎔科技材料股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53B0662",
+          "name": "綠威環保科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53B0959",
+          "name": "永成環科股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53B0969",
+          "name": "萬嘉環保工業股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53B1472",
+          "name": "達清環保企業股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53B3032",
+          "name": "中台資源科技股份有限公司一廠",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53B3181",
+          "name": "堡喬科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53B4674",
+          "name": "晟裕科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53B4763",
+          "name": "鐿豐環保科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53B6284",
+          "name": "冠順環保企業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "H53D0191",
+          "name": "昇豐能源科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R3",
+          "type_label": "處理機構",
+          "control_no": "H4702630",
+          "name": "順倉股份有限公司",
+          "capacity": 2250.0
+        },
+        {
+          "type": "R3",
+          "type_label": "處理機構",
+          "control_no": "H5201141",
+          "name": "易增股份有限公司",
+          "capacity": 3600.0
+        },
+        {
+          "type": "R3",
+          "type_label": "處理機構",
+          "control_no": "H52A0541",
+          "name": "明薘企業有限公司",
+          "capacity": 690.0
+        },
+        {
+          "type": "R3",
+          "type_label": "處理機構",
+          "control_no": "H5308645",
+          "name": "絃瑞科技股份有限公司",
+          "capacity": 561.0
+        },
+        {
+          "type": "R3",
+          "type_label": "處理機構",
+          "control_no": "H53A0704",
+          "name": "嘉德創資源股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R3",
+          "type_label": "處理機構",
+          "control_no": "H53A2007",
+          "name": "日環股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R3",
+          "type_label": "處理機構",
+          "control_no": "H53A6722",
+          "name": "冠柏環保科技有限公司",
+          "capacity": 1200.0
+        },
+        {
+          "type": "R3",
+          "type_label": "處理機構",
+          "control_no": "H53A6821",
+          "name": "尚達化工科技股份有限公司",
+          "capacity": 3600.0
+        },
+        {
+          "type": "R3",
+          "type_label": "處理機構",
+          "control_no": "H53A8302",
+          "name": "昇廣環保工業有限公司",
+          "capacity": 528.0
+        },
+        {
+          "type": "R3",
+          "type_label": "處理機構",
+          "control_no": "H53B0395",
+          "name": "台鎔科技材料股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R3",
+          "type_label": "處理機構",
+          "control_no": "H53B0959",
+          "name": "永成環科股份有限公司",
+          "capacity": 2620.0
+        },
+        {
+          "type": "R3",
+          "type_label": "處理機構",
+          "control_no": "H53B3032",
+          "name": "中台資源科技股份有限公司一廠",
+          "capacity": null
+        }
+      ],
+      "total_capacity": 435412.9,
+      "count": 224
+    },
+    {
+      "county": "臺中市",
+      "facilities": [
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B0005534",
+          "name": "東豐益有限公司",
+          "capacity": 1270.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B0012388",
+          "name": "甲晟股份有限公司",
+          "capacity": 800.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B0012397",
+          "name": "欣明工程有限公司",
+          "capacity": 500.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B0208366",
+          "name": "大金工程顧問股份有限公司",
+          "capacity": 450.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B0303946",
+          "name": "邑展環保科技有限公司",
+          "capacity": 1775.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B0401312",
+          "name": "清楊企業有限公司",
+          "capacity": 1700.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B0412673",
+          "name": "高傳實業有限公司",
+          "capacity": 1168.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B0503526",
+          "name": "達亞科技有限公司",
+          "capacity": 598.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B0504881",
+          "name": "世侑實業有限公司",
+          "capacity": 13699.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B0514216",
+          "name": "韋佶實業有限公司",
+          "capacity": 3250.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B0516649",
+          "name": "凱鑫環保事業有限公司",
+          "capacity": 490.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B19A3556",
+          "name": "朱安環保科技有限公司",
+          "capacity": 1188.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B19A5285",
+          "name": "玖如環保科技股份有限公司",
+          "capacity": 4405.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B2005407",
+          "name": "環偉實業股份有限公司",
+          "capacity": 18267.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B2005416",
+          "name": "立環科技股份有限公司",
+          "capacity": 6020.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B2006815",
+          "name": "貫欣環保工程股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B20A4939",
+          "name": "鑨和有限公司",
+          "capacity": 1972.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B20A8862",
+          "name": "綠瑩環境資源有限公司",
+          "capacity": 800.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B21A8065",
+          "name": "瑞軒油品有限公司",
+          "capacity": 156.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B21A9726",
+          "name": "富鐵實業有限公司",
+          "capacity": 26799.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B21B0909",
+          "name": "新悅環保科技有限公司",
+          "capacity": 226.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B22B0172",
+          "name": "台晟工程行",
+          "capacity": 314.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B22B1506",
+          "name": "上齡實業有限公司",
+          "capacity": 4626.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B23C5590",
+          "name": "建越科技工程股份有限公司台中分公司",
+          "capacity": 12226.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B23C5798",
+          "name": "家肯環保科技有限公司",
+          "capacity": 26235.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B23C6548",
+          "name": "家宬環保股份有限公司",
+          "capacity": 5903.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B23C7150",
+          "name": "金滿溢運輸有限公司",
+          "capacity": 350.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B24B9500",
+          "name": "有旺環保科技股份有限公司",
+          "capacity": 2499.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B25A7928",
+          "name": "信棋科技有限公司",
+          "capacity": 1860.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B25A9221",
+          "name": "大豐環保科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B25B8696",
+          "name": "允淨清除有限公司",
+          "capacity": 1500.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B25D4806",
+          "name": "禾贏環保股份有限公司",
+          "capacity": 3330.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B8804342",
+          "name": "令和堂交通股份有限公司",
+          "capacity": 28004.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B8806444",
+          "name": "巨暉環保股份有限公司",
+          "capacity": 4182.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B8807236",
+          "name": "登馳環保科技股份有限公司",
+          "capacity": 11195.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B9004382",
+          "name": "廣銓環保科技有限公司",
+          "capacity": 14180.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B9004551",
+          "name": "震源環保股份有限公司",
+          "capacity": 3368.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B9009707",
+          "name": "金麟環保科技有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B9010862",
+          "name": "暉鼎資源管理股份有限公司",
+          "capacity": 38000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B9102212",
+          "name": "沅展營造股份有限公司",
+          "capacity": 4951.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B9303148",
+          "name": "有財企業有限公司",
+          "capacity": 6992.7
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B9405558",
+          "name": "東京有限公司",
+          "capacity": 11407.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "B99A0019",
+          "name": "潔安環保工程有限公司",
+          "capacity": 10606.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "L0104207",
+          "name": "巨堡環保工程有限公司",
+          "capacity": 4380.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "L0104485",
+          "name": "長緯通運股份有限公司",
+          "capacity": 31106.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "L02A2585",
+          "name": "康福環保工程有限公司",
+          "capacity": 7430.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "L05A1443",
+          "name": "風速工程有限公司",
+          "capacity": 2758.6
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "L8804642",
+          "name": "嘉彬汽車貨運股份有限公司",
+          "capacity": 51000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "L8807750",
+          "name": "嘉錩環保工程有限公司",
+          "capacity": 11840.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "L9101524",
+          "name": "中港環保工程股份有限公司",
+          "capacity": 7200.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "L91A0114",
+          "name": "旭貿興業有限公司",
+          "capacity": 1500.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "L91A0798",
+          "name": "森鼎環保有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "L91A2239",
+          "name": "振誠環保有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "L9895003",
+          "name": "惠嘉電實業股份有限公司",
+          "capacity": 1063.0
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "B0010339",
+          "name": "翰陞環保科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "L0205861",
+          "name": "豐和環保科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "L9200693",
+          "name": "正隆股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "L9307384",
+          "name": "全精英事業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R3",
+          "type_label": "處理機構",
+          "control_no": "L9101720",
+          "name": "祥祐資源再生股份有限公司",
+          "capacity": null
+        }
+      ],
+      "total_capacity": 395539.3,
+      "count": 59
+    },
+    {
+      "county": "高雄市",
+      "facilities": [
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E1501892",
+          "name": "星光貨運有限公司",
+          "capacity": 6282.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E1508293",
+          "name": "頡�盚篞~有限公司",
+          "capacity": 1690.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E1509594",
+          "name": "金鑫環保科技有限公司",
+          "capacity": 1800.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E1509816",
+          "name": "豪宇環保科技有限公司",
+          "capacity": 295.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E1601306",
+          "name": "山明環保有限公司",
+          "capacity": 3550.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E1604638",
+          "name": "岡聯事業股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E1614009",
+          "name": "福航貨櫃貨運股份有限公司",
+          "capacity": 1092.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E1614563",
+          "name": "聖堡實業股份有限公司",
+          "capacity": 3038.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E20A5758",
+          "name": "熒標通運有限公司",
+          "capacity": 398.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E2303283",
+          "name": "墨立企業有限公司",
+          "capacity": 2000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E2403224",
+          "name": "三裕運輸股份有限公司",
+          "capacity": 8535.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E2900184",
+          "name": "生紘環保有限公司",
+          "capacity": 6147.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E2904762",
+          "name": "鼎加工業有限公司",
+          "capacity": 2500.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E3200174",
+          "name": "祥億通運有限公司",
+          "capacity": 740.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E3200745",
+          "name": "展億環保科技有限公司",
+          "capacity": 8000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E48A6150",
+          "name": "潔安環保工程有限公司高雄分公司",
+          "capacity": 343.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E49A7529",
+          "name": "典唐資材股份有限公司",
+          "capacity": 5168.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E49B2348",
+          "name": "信鈞企業有限公司",
+          "capacity": 750.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E49B2704",
+          "name": "中特資源科技股份有限公司",
+          "capacity": 4860.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E49B5649",
+          "name": "凱芯環保有限公司",
+          "capacity": 8304.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E5009219",
+          "name": "國鉅環保科技股份有限公司",
+          "capacity": 959.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E5095019",
+          "name": "鈺辰企業股份有限公司",
+          "capacity": 3800.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E5095153",
+          "name": "信利環保工程股份有限公司",
+          "capacity": 12593.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E50A1956",
+          "name": "歐聯環保科技有限公司",
+          "capacity": 5200.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E50A6966",
+          "name": "高良實業有限公司",
+          "capacity": 15263.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E50A7390",
+          "name": "睿鼎環工有限公司",
+          "capacity": 1014.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E50B1735",
+          "name": "永鳴環保有限公司",
+          "capacity": 4512.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E50B1834",
+          "name": "振立交通股份有限公司",
+          "capacity": 14998.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E50B5965",
+          "name": "頂潔環保有限公司",
+          "capacity": 455.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E50B5975",
+          "name": "弘偉環保工程股份有限公司",
+          "capacity": 11497.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E50B6943",
+          "name": "鑫清環保科技有限公司",
+          "capacity": 4833.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E50B8711",
+          "name": "暉鼎資源管理股份有限公司高雄分公司",
+          "capacity": 868.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E50C1891",
+          "name": "利多源企業有限公司",
+          "capacity": 1602.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E51A4569",
+          "name": "詠暉實業有限公司",
+          "capacity": 475.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E51A5151",
+          "name": "東穎環保有限公司",
+          "capacity": 478.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E53A8858",
+          "name": "新世紀環保服務股份有限公司",
+          "capacity": 9866.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E5490050",
+          "name": "偉正交通股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E54B0212",
+          "name": "綠將環保有限公司",
+          "capacity": 380.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E5695135",
+          "name": "福統通運股份有限公司",
+          "capacity": 3100.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "E56B2179",
+          "name": "億裕通運股份有限公司",
+          "capacity": 41594.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "S15A5407",
+          "name": "天辰環保股份有限公司",
+          "capacity": 1735.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "S1807474",
+          "name": "惠能環保科技有限公司",
+          "capacity": 18000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "S2005894",
+          "name": "郡大實業股份有限公司",
+          "capacity": 3500.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "S2011552",
+          "name": "圓立環保股份有限公司",
+          "capacity": 3600.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "S2014722",
+          "name": "高徵實業股份有限公司",
+          "capacity": 3600.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "S2014900",
+          "name": "台灣美加金屬股份有限公司",
+          "capacity": 1677.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "S20A3925",
+          "name": "唐山環保有限公司",
+          "capacity": 2373.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "S23A0510",
+          "name": "聖傑有限公司",
+          "capacity": 1307.0
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "E1601011",
+          "name": "太田水素工坊生技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "E1601502",
+          "name": "益綠環保科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "E1601762",
+          "name": "吉衛股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "E1603588",
+          "name": "大寧股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "E1614849",
+          "name": "大承循環股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "E2000536",
+          "name": "瑩越資源股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "E2000572",
+          "name": "兌泳有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "E2000983",
+          "name": "加郁企業有限公司大發廠",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "E2001300",
+          "name": "慶旺工程股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "E2001551",
+          "name": "高徵實業有限公司大發廠",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "E2004294",
+          "name": "宏冠環保科技有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "E2004472",
+          "name": "樺智有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "E2004721",
+          "name": "榮鼎國際有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "E20B0725",
+          "name": "聖寶貿易有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "E20B0913",
+          "name": "東南高良資源再生股份有限公司大發廠",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "E2300666",
+          "name": "萬宜昌環保科技有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "E2302759",
+          "name": "雄大宇環保有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "E2402307",
+          "name": "咏國盛股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "E2600509",
+          "name": "燁民實業股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "E2600545",
+          "name": "富元環保開發股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "E2600698",
+          "name": "永瑞實業股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "E5408829",
+          "name": "惠鐿企業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "E56A0453",
+          "name": "如欲企業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "E56B7604",
+          "name": "德暉興業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "S1666526",
+          "name": "綠大實業股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "S16A0214",
+          "name": "虹京資源股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "S2000602",
+          "name": "自翔工業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "S2002928",
+          "name": "台灣美加金屬股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "S2005410",
+          "name": "台灣瑞斯曼股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "S2008859",
+          "name": "旋元實業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "S2012184",
+          "name": "旻川興業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "S2013065",
+          "name": "周辰實業股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "S2014875",
+          "name": "岡廷企業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "S2090080",
+          "name": "弘偉環保工程股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "S20A1701",
+          "name": "長強興業股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "S20A3658",
+          "name": "漢林環保科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "S2213707",
+          "name": "益利達資源科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "S2907697",
+          "name": "鼎加工業有公司",
+          "capacity": null
+        },
+        {
+          "type": "R3",
+          "type_label": "處理機構",
+          "control_no": "S2011552",
+          "name": "圓立環保股份有限公司",
+          "capacity": 360.0
+        },
+        {
+          "type": "R3",
+          "type_label": "處理機構",
+          "control_no": "S2011776",
+          "name": "鈺辰企業股份有限公司",
+          "capacity": 1827.0
+        },
+        {
+          "type": "R3",
+          "type_label": "處理機構",
+          "control_no": "S2907697",
+          "name": "鼎加工業有限公司",
+          "capacity": 950.0
+        }
+      ],
+      "total_capacity": 237908.0,
+      "count": 89
+    },
+    {
+      "county": "新竹縣",
+      "facilities": [
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "J5504346",
+          "name": "金鼎浩股份有限公司",
+          "capacity": 33060.3
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "J55A4947",
+          "name": "祐立資源再利用股份有限公司",
+          "capacity": 3838.38
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "J55A5064",
+          "name": "三皇環保工程有限公司",
+          "capacity": 7900.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "J55A5727",
+          "name": "展望通運股份有限公司",
+          "capacity": 38080.38
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "J55A9571",
+          "name": "宏威達環保事業有限公司",
+          "capacity": 1795.56
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "J55B8560",
+          "name": "曨澤工程有限公司",
+          "capacity": 5500.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "J55C8587",
+          "name": "展威交通有限公司",
+          "capacity": 25217.4
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "J55D0758",
+          "name": "邦尼環保有限公司",
+          "capacity": 476.58
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "J55D1112",
+          "name": "運必清環保有限公司",
+          "capacity": 24000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "J55D3445",
+          "name": "元宇環保科技有限公司",
+          "capacity": 350.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "J55D5085",
+          "name": "勝朋環保科技有限公司",
+          "capacity": 1500.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "J55D5619",
+          "name": "恩亞環保工程有限公司",
+          "capacity": 850.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "J55D6508",
+          "name": "正榮國際展業股份有限公司",
+          "capacity": 1757.34
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "J56A0613",
+          "name": "翔鴻廢棄物清除有限公司",
+          "capacity": 1480.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "J56A3211",
+          "name": "大鑫金屬企業有限公司",
+          "capacity": 200.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "J57A3256",
+          "name": "金瑞隆環保有限公司",
+          "capacity": 263.25
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "J58A8627",
+          "name": "樂禾環境有限公司",
+          "capacity": 1556.1
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "J5909583",
+          "name": "向陽科技股份有限公司新竹廠",
+          "capacity": 500.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "J5995043",
+          "name": "泰夌企業有限公司",
+          "capacity": 1430.65
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "J59A6240",
+          "name": "吉成實業有限公司",
+          "capacity": 1785.42
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "J59A7832",
+          "name": "豪成科技股份有限公司",
+          "capacity": 383.83
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "J59B4201",
+          "name": "尚業工程企業有限公司",
+          "capacity": 2000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "J59C2133",
+          "name": "寰冠環保有限公司",
+          "capacity": 900.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "J59C3903",
+          "name": "泳昕有限公司",
+          "capacity": 1000.0
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "J5501658",
+          "name": "萬集興環保工程股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "J5604458",
+          "name": "峻源股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "J6503834",
+          "name": "艾仕倫股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R3",
+          "type_label": "處理機構",
+          "control_no": "J5909583",
+          "name": "向陽科技股份有限公司新竹廠",
+          "capacity": 170.0
+        }
+      ],
+      "total_capacity": 155995.18999999997,
+      "count": 28
+    },
+    {
+      "county": "嘉義市",
+      "facilities": [
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "I26A9223",
+          "name": "嘉禾環保科技有限公司",
+          "capacity": 1420.12
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "I26B3925",
+          "name": "大佳順有限公司",
+          "capacity": 2026.64
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "I26B5703",
+          "name": "嘉茂交通股份有限公司",
+          "capacity": 144787.0
+        }
+      ],
+      "total_capacity": 148233.76,
+      "count": 3
+    },
+    {
+      "county": "雲林縣",
+      "facilities": [
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "P4606747",
+          "name": "筌茂實業有限公司",
+          "capacity": 1306.5
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "P46A1106",
+          "name": "泓璟環保工程有限公司",
+          "capacity": 17500.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "P46B2418",
+          "name": "琩育環保有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "P46B3684",
+          "name": "宏泉環保有限公司",
+          "capacity": 9500.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "P46B6688",
+          "name": "紘創環保股份有限公司",
+          "capacity": 5100.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "P46B7626",
+          "name": "啟翔紙業股份有限公司",
+          "capacity": 300.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "P48A0712",
+          "name": "永程再生資源有限公司",
+          "capacity": 1214.46
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "P48A6968",
+          "name": "尚唯有限公司",
+          "capacity": 1300.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "P48A7104",
+          "name": "泓潤環保科技有限公司",
+          "capacity": 10000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "P48A8182",
+          "name": "百鴻環保科技有限公司",
+          "capacity": 2340.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "P48A8706",
+          "name": "德輝環保有限公司",
+          "capacity": 2317.9
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "P49A1319",
+          "name": "友土交通股份有限公司",
+          "capacity": 45632.5
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "P54A0350",
+          "name": "青新環境工程股份有限公司",
+          "capacity": 20000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "P58A1289",
+          "name": "上允環保有限公司",
+          "capacity": 5735.6
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "P6404063",
+          "name": "京通企業有限公司",
+          "capacity": 1170.0
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "P46B7676",
+          "name": "興蓮錩資源科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "P48A7481",
+          "name": "綠美永續資源股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "P5205575",
+          "name": "明鴻環保工程股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "P5404096",
+          "name": "達榮環保股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "P55A0068",
+          "name": "東元國際股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "P5802074",
+          "name": "南亞塑膠工業股份有限公司麥寮分公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "P6201053",
+          "name": "日友環保科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "P63A1208",
+          "name": "騏霖塑膠有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R3",
+          "type_label": "處理機構",
+          "control_no": "P5802074",
+          "name": "南亞塑膠工業股份有限公司麥寮分公司",
+          "capacity": null
+        },
+        {
+          "type": "R3",
+          "type_label": "處理機構",
+          "control_no": "P6201053",
+          "name": "日友環保科技股份有限公司",
+          "capacity": null
+        }
+      ],
+      "total_capacity": 123416.96,
+      "count": 25
+    },
+    {
+      "county": "臺南市",
+      "facilities": [
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "D1000342",
+          "name": "祥金環保有限公司",
+          "capacity": 16830.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "D1007216",
+          "name": "海諦環保有限公司",
+          "capacity": 1074.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "D27A7726",
+          "name": "利永貞環保事業有限公司",
+          "capacity": 2978.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "D28A3551",
+          "name": "友益環保科技有限公司",
+          "capacity": 90.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "D28A6397",
+          "name": "宏天工程顧問股份有限公司",
+          "capacity": 100.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "D31A2582",
+          "name": "台灣運籌服務科技股份有限公司",
+          "capacity": 3261.1
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "D3208355",
+          "name": "鴻田建設有限公司",
+          "capacity": 2211.3
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "D32B1902",
+          "name": "光洋應用材料科技股份有限公司",
+          "capacity": 1815.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "D32B7148",
+          "name": "群運環保股份有限公司",
+          "capacity": 19355.7
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "D32D4633",
+          "name": "南科環境技術股份有限公司",
+          "capacity": 2147.6
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "D33A5100",
+          "name": "嵩詠實業有限公司",
+          "capacity": 16048.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "D8700916",
+          "name": "更新實業股份有限公司",
+          "capacity": 2044.4
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "D9000531",
+          "name": "首灃企業股份有限公司",
+          "capacity": 15259.9
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "D9007772",
+          "name": "茂益交通股份有限公司",
+          "capacity": 14000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "R1090127",
+          "name": "正新環保工程股份有限公司",
+          "capacity": 844.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "R10A2990",
+          "name": "達和廢棄物清除股份有限公司台南分公司",
+          "capacity": 12000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "R1409877",
+          "name": "順利興實業有限公司",
+          "capacity": 1200.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "R8490054",
+          "name": "豐益環保科技有限公司",
+          "capacity": 3050.0
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "D0300076",
+          "name": "國中企業行",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "D1401296",
+          "name": "銀鋒科技有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "D2806704",
+          "name": "奮億金屬實業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "D28A6634",
+          "name": "金東聖環保科技有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "D28A7612",
+          "name": "裕豐環保科技有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "D28B0198",
+          "name": "瑞穗國際有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "D8806173",
+          "name": "茂成金屬有限公司佳里廠",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "D9100634",
+          "name": "益大環保科技有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "D9102218",
+          "name": "三安環保科技有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "D9102754",
+          "name": "金東聖環保科技有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "D9200291",
+          "name": "大登環保科技股份有限公司柳營廠",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "D9200353",
+          "name": "光洋應用材料科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "D9200979",
+          "name": "金士盛股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "D9201725",
+          "name": "奇新瑞環保科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "D9201789",
+          "name": "利百景股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "D9202688",
+          "name": "光宇材料股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "D9202875",
+          "name": "泰和環保科技有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "D9203818",
+          "name": "新創環保科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "D9204020",
+          "name": "旭優能源科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "D9205367",
+          "name": "致圓方正科技股份有限公司二廠",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "D9501944",
+          "name": "碩鼎資源再生股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "D9800442",
+          "name": "綠覆資源科技有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "R0404912",
+          "name": "識昌實業股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "R10A4124",
+          "name": "綠塑資源再生有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "R14A2227",
+          "name": "九九峰企業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "R87A0244",
+          "name": "大南方資源再生股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "R9204749",
+          "name": "光洋應用材料科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "R92A0748",
+          "name": "台灣瑞環股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R3",
+          "type_label": "處理機構",
+          "control_no": "D9201789",
+          "name": "利百景股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R3",
+          "type_label": "處理機構",
+          "control_no": "D9203818",
+          "name": "新創環保科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R3",
+          "type_label": "處理機構",
+          "control_no": "R14A2227",
+          "name": "九九峰企業有限公司",
+          "capacity": 540.0
+        },
+        {
+          "type": "R3",
+          "type_label": "處理機構",
+          "control_no": "R92A0748",
+          "name": "台灣瑞環股份有限公司",
+          "capacity": 1260.0
+        }
+      ],
+      "total_capacity": 116108.99999999999,
+      "count": 50
+    },
+    {
+      "county": "苗栗縣",
+      "facilities": [
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "K68A1381",
+          "name": "鴻準企業有限公司",
+          "capacity": 2400.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "K68A4474",
+          "name": "中天企業社",
+          "capacity": 5000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "K68A4810",
+          "name": "巨橙環科有限公司",
+          "capacity": 1648.92
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "K68A5244",
+          "name": "泰鋒環保科技",
+          "capacity": 2800.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "K68A5947",
+          "name": "源濶再生工程有限公司",
+          "capacity": 1000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "K68A7082",
+          "name": "華品環保工程股份有限公司",
+          "capacity": 15440.1
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "K68A7567",
+          "name": "福春通運股份有限公司",
+          "capacity": 48690.5
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "K68A7864",
+          "name": "永琚實業有限公司",
+          "capacity": 436.48
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "K69A2215",
+          "name": "興潤環保科技有限公司",
+          "capacity": 665.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "K69A2641",
+          "name": "鑫盈環保顧問有限公司",
+          "capacity": 1290.9
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "K71B0161",
+          "name": "天成環保有限公司",
+          "capacity": 2110.04
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "K71B0923",
+          "name": "茗展貿易有限公司",
+          "capacity": 2285.4
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "K71B6040",
+          "name": "綠寶能源科技股份有限公司",
+          "capacity": 165.9
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "K72A8559",
+          "name": "皓偉資源科技有限公司",
+          "capacity": 1750.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "K72A9418",
+          "name": "鴻陽環保有限公司",
+          "capacity": 3177.2
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "K72B0097",
+          "name": "明所有限公司",
+          "capacity": 3000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "K73A1122",
+          "name": "翰威環保科技有限公司",
+          "capacity": 1004.9
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "K73A3495",
+          "name": "長煜環保工程有限公司",
+          "capacity": 1005.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "K7604664",
+          "name": "立泰通運股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "K77A0085",
+          "name": "鴻茂環境科技股份有限公司",
+          "capacity": 5000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "K7903680",
+          "name": "巨榮環境科技有限公司",
+          "capacity": 6858.9
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "K7903804",
+          "name": "垣廷有限公司",
+          "capacity": 2320.0
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "K68A7468",
+          "name": "新茂資源股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "K70A0199",
+          "name": "愷盛環境科技有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "K83A0049",
+          "name": "威泰砂石有限公司",
+          "capacity": null
+        }
+      ],
+      "total_capacity": 108049.23999999996,
+      "count": 25
+    },
+    {
+      "county": "彰化縣",
+      "facilities": [
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "N0727519",
+          "name": "晨貿環保股份有限公司",
+          "capacity": 14291.94
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "N07A3900",
+          "name": "世統國際企業股份有限公司",
+          "capacity": 1778.4
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "N07B1575",
+          "name": "泰竣企業有限公司",
+          "capacity": 3978.78
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "N07C0930",
+          "name": "榮育清除有限公司",
+          "capacity": 6086.34
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "N08A4458",
+          "name": "慶和鑫環保有限公司",
+          "capacity": 2450.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "N14A0717",
+          "name": "連盈通運有限公司",
+          "capacity": 5390.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "N21A2277",
+          "name": "世桀企業有限公司",
+          "capacity": 2733.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "N2207476",
+          "name": "富隆環保有限公司",
+          "capacity": 3363.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "N2810151",
+          "name": "昌昇環保股份有限公司",
+          "capacity": 702.0
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "N15A0198",
+          "name": "台灣日鑛金屬股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "N15A0386",
+          "name": "榮寶企業股份有限公司資源再生廠",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "N15A2679",
+          "name": "力麗環保股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "N16A3909",
+          "name": "豐堉資源股份有限公司",
+          "capacity": null
+        }
+      ],
+      "total_capacity": 40773.46,
+      "count": 13
+    },
+    {
+      "county": "屏東縣",
+      "facilities": [
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "T42A0358",
+          "name": "宏屏資源科技股份有限公司",
+          "capacity": 1054.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "T42A9192",
+          "name": "財億貨運有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "T42B8795",
+          "name": "豐碩環保科技有限公司",
+          "capacity": 1858.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "T42B8864",
+          "name": "屏順企業股份有限公司",
+          "capacity": 3580.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "T43A3446",
+          "name": "松鴻環保企業有限公司",
+          "capacity": 5400.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "T43A4177",
+          "name": "樟宜聯合事業股份有限公司",
+          "capacity": 7770.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "T46A1069",
+          "name": "漢林環保科技股份有限公司",
+          "capacity": 4608.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "T4995022",
+          "name": "連祥環保汽車貨運行",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "T52A1439",
+          "name": "京璟環保有限公司",
+          "capacity": 2000.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "T54A4592",
+          "name": "茂旺企業有限公司",
+          "capacity": 3292.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "T57A0525",
+          "name": "萬興資源開發實業社",
+          "capacity": 1610.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "T5904226",
+          "name": "威昇貨運有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "T5007535",
+          "name": "力優勢環保股份有限公司屏東廠",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "T5704664",
+          "name": "聿陽有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "T57A0179",
+          "name": "旭紘環保科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "T57A1484",
+          "name": "崧清環保科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "T58A1825",
+          "name": "鉅正環保有限公司新園廠",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "T61A0648",
+          "name": "興隴科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "T6203862",
+          "name": "兆恆能資科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "T6204038",
+          "name": "大恆資源科技股份有限公司二廠",
+          "capacity": null
+        }
+      ],
+      "total_capacity": 31172.0,
+      "count": 20
+    },
+    {
+      "county": "南投縣",
+      "facilities": [
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "M3305227",
+          "name": "國際綠色處理股份有限公司",
+          "capacity": 215.4
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "M3390039",
+          "name": "永利環保工程企業有限公司",
+          "capacity": 20858.37
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "M33A3197",
+          "name": "寬勝環保科技有限公司",
+          "capacity": 1130.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "M33B1009",
+          "name": "千肪環保科技有限公司",
+          "capacity": 117.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "M35A3098",
+          "name": "潔生環保科技股份有限公司",
+          "capacity": 6140.94
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "M36A0851",
+          "name": "凱盛環保科技有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "M35A2981",
+          "name": "昇揚環境資源股份有限公司",
+          "capacity": null
+        }
+      ],
+      "total_capacity": 28461.71,
+      "count": 7
+    },
+    {
+      "county": "臺東縣",
+      "facilities": [
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "V7502664",
+          "name": "浩群開發股份有限公司",
+          "capacity": 18395.0
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "V75B2631",
+          "name": "綠石環保資源股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "V75B3055",
+          "name": "永燦環保科技有限公司",
+          "capacity": null
+        }
+      ],
+      "total_capacity": 18395.0,
+      "count": 3
+    },
+    {
+      "county": "嘉義縣",
+      "facilities": [
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "Q66A2937",
+          "name": "卓越環保科技有限公司",
+          "capacity": 9400.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "Q69A0530",
+          "name": "以成科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "Q76A0103",
+          "name": "祐聖企業股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "Q76A4066",
+          "name": "強本汽車交通事業股份有限公司",
+          "capacity": 8196.5
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "Q7905142",
+          "name": "勇方有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "Q6604673",
+          "name": "鴻昱工程有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "Q76A0103",
+          "name": "祐聖企業股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "Q77A5613",
+          "name": "嘉隆環保科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "Q7804597",
+          "name": "瑞倉環保股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R3",
+          "type_label": "處理機構",
+          "control_no": "Q76A0103",
+          "name": "祐聖企業股份有限公司",
+          "capacity": 200.0
+        }
+      ],
+      "total_capacity": 17796.5,
+      "count": 10
+    },
+    {
+      "county": "宜蘭縣",
+      "facilities": [
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "G3004187",
+          "name": "境庭有限公司",
+          "capacity": 6752.2
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "G32A4998",
+          "name": "台灣通運倉儲股份有限公司蘇澳分公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "G37A2729",
+          "name": "承剛環保有限公司",
+          "capacity": 288.6
+        }
+      ],
+      "total_capacity": 7040.8,
+      "count": 3
+    },
+    {
+      "county": "澎湖縣",
+      "facilities": [
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "X04B0159",
+          "name": "維源科技環保有限公司",
+          "capacity": 4735.0
+        }
+      ],
+      "total_capacity": 4735.0,
+      "count": 1
+    },
+    {
+      "county": "新竹市",
+      "facilities": [
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "O1708061",
+          "name": "昂得企業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "O1748010",
+          "name": "業豐環保有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "O1748403",
+          "name": "中連國際實業股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "O1749277",
+          "name": "琦太事業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "O1749768",
+          "name": "順銘企業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "O1795617",
+          "name": "慶豐環保工程企業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "O17A3992",
+          "name": "汯宸股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "O17K7511",
+          "name": "潤達環保企業有限公司",
+          "capacity": 480.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "O17L5241",
+          "name": "聖統環保有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "O17L5340",
+          "name": "有立可環境科技有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "O17L5895",
+          "name": "順竹環保有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "O17L6576",
+          "name": "騏森環保有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "O17L8394",
+          "name": "松鼎資源開發股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "O17M0733",
+          "name": "巨豐環境工程有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "O17M3361",
+          "name": "原富貨運股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "O17M5268",
+          "name": "華鎮環保科技有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "O17N2043",
+          "name": "伍齊資源有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "O17N2954",
+          "name": "長源國際物流股份有限公司",
+          "capacity": 1800.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "O17N5285",
+          "name": "德勤環保服務有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "O17P2050",
+          "name": "大佳豪環保有限公司",
+          "capacity": 1214.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "O17Q8768",
+          "name": "慶豐環保工程企業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "O17P1131",
+          "name": "金益鼎企業股份有限公司西濱廠",
+          "capacity": null
+        }
+      ],
+      "total_capacity": 3494.0,
+      "count": 22
+    },
+    {
+      "county": "新北市",
+      "facilities": [
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "F0190021",
+          "name": "侑晉科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "F04B1679",
+          "name": "高專能源股份有限公司",
+          "capacity": 1425.0
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "F0611543",
+          "name": "佛力企業股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "F08A5684",
+          "name": "榮工大發甲清股份有限公司",
+          "capacity": 27.18
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "F08B0562",
+          "name": "森暉環保有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "F09A1211",
+          "name": "日億環保股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "F09A2259",
+          "name": "聯宭環保科技有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "F13B1569",
+          "name": "漢榮環保企業有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "F13B3070",
+          "name": "耀昇環保科技有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "F13B5323",
+          "name": "聯鑫資源科技有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "F17B8723",
+          "name": "盛珵股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "F01D1688",
+          "name": "黑水虻農業科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "F07B7296",
+          "name": "大東環保股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "F0814777",
+          "name": "陽光城市開發股份有限公司鶯歌廠",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "F09A9938",
+          "name": "久力環保股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "F15B0353",
+          "name": "俊曜工程有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "F15B0521",
+          "name": "超捷環保有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "F2304032",
+          "name": "振銘環保工程股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "F23A6348",
+          "name": "綠美地環保資源股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R3",
+          "type_label": "處理機構",
+          "control_no": "F0901159",
+          "name": "松益化工股份有限公司",
+          "capacity": 1650.0
+        }
+      ],
+      "total_capacity": 3102.1800000000003,
+      "count": 20
+    },
+    {
+      "county": "臺北市",
+      "facilities": [
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "A35D2366",
+          "name": "大云永續科技股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "A3901049",
+          "name": "嘉德技術開發股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "A45A0957",
+          "name": "台灣三資科技股份有限公司",
+          "capacity": 57.2
+        }
+      ],
+      "total_capacity": 57.2,
+      "count": 3
+    },
+    {
+      "county": "花蓮縣",
+      "facilities": [
+        {
+          "type": "R1",
+          "type_label": "清除機構",
+          "control_no": "U95A2342",
+          "name": "大正環保企業社",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "U0190690",
+          "name": "新展東股份有限公司",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "U91B2745",
+          "name": "台灣水泥股份有限公司花蓮廠乙級廢棄物處理機構",
+          "capacity": null
+        }
+      ],
+      "total_capacity": 0,
+      "count": 3
+    },
+    {
+      "county": "金門縣",
+      "facilities": [
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "W0409702",
+          "name": "閩揚環保股份有限公司",
+          "capacity": null
+        }
+      ],
+      "total_capacity": 0,
+      "count": 1
+    },
+    {
+      "county": "基隆市",
+      "facilities": [
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "C11A0238",
+          "name": "富國建材行",
+          "capacity": null
+        },
+        {
+          "type": "R2",
+          "type_label": "處理同意設置",
+          "control_no": "C16A0203",
+          "name": "尊弘環保股份有限公司",
+          "capacity": null
+        }
+      ],
+      "total_capacity": 0,
+      "count": 2
+    }
+  ]
+}
