@@ -248,28 +248,35 @@ def crawl_type(stype, base_dir):
     print(f"Crawling {stype} ({label})")
     print(f"{'='*60}")
 
-    session = get_session()
+    # Scan ALL cached list pages to find the first page needing work
+    list_files = sorted(
+        [f for f in os.listdir(raw_dir) if f.startswith("list_p") and f.endswith(".html")],
+        key=lambda f: int(f.replace("list_p", "").replace(".html", ""))
+    )
 
-    # Scan cached list pages to find the first page needing work
     start_page = 1
-    p = 1
-    while True:
-        list_file = os.path.join(raw_dir, f"list_p{p}.html")
-        if not os.path.exists(list_file):
-            break
-        with open(list_file, "r", encoding="utf-8") as f:
+    last_complete = 0
+    for lf in list_files:
+        p = int(lf.replace("list_p", "").replace(".html", ""))
+        with open(os.path.join(raw_dir, lf), "r", encoding="utf-8") as f:
             cached_soup = BeautifulSoup(f.read(), "html.parser")
         cached_records = get_list_records(cached_soup)
         if not cached_records:
-            break
+            continue
         all_cached = all(
             os.path.exists(os.path.join(raw_dir, f"detail_{r['control_no']}.html"))
             for r in cached_records
         )
-        if not all_cached:
+        if all_cached:
+            last_complete = max(last_complete, p)
+        else:
+            start_page = p
             break
-        start_page = p + 1
-        p += 1
+    else:
+        if last_complete > 0:
+            start_page = last_complete + 1
+
+    session = get_session()
 
     print(f"Submitting search for {stype}...")
     current_soup = _submit_search(session, stype)
