@@ -58,6 +58,86 @@ def save_html(raw_dir, filename, html):
         f.write(html)
 
 
+def _go_back(session, detail_soup):
+    back_target = "lkbReturnA"
+    for link in detail_soup.find_all("a"):
+        href = link.get("href", "")
+        m = re.search(r"__doPostBack\('(lkbReturnA|lnkGoBack)','([^']*)'\)", href)
+        if m:
+            back_target = m.group(1)
+            break
+
+    fields = extract_asp_fields(detail_soup)
+    back_data = {
+        **fields,
+        "__EVENTTARGET": back_target,
+        "__EVENTARGUMENT": "",
+        "Hid_PType": "Low",
+        "Area": "0",
+        "txbIsUserView": "",
+        "SortCmd": "",
+    }
+    back_html = post_and_decode(session, back_data)
+    return BeautifulSoup(back_html, "html.parser")
+
+
+def _submit_search(session, stype):
+    resp = session.get(BASE_URL, timeout=30)
+    resp.encoding = "big5"
+    search_soup = BeautifulSoup(resp.text, "html.parser")
+    fields = extract_asp_fields(search_soup)
+    data = {
+        **fields,
+        "Hid_PType": "Low", "Area": "0", "QrySType": stype,
+        "dplGrade": "", "QrySNo": "", "QrySName": "",
+        "HiddenField1": "", "txbAddr": "", "dplTreMethod": "",
+        "QryWasteMidNo": "", "QryWasteMidName": "",
+        "QryWasteNo": "", "QryWasteName": "",
+        "ddlOverDate": "", "IssueStartDate": "", "IssueEndDate": "",
+        "QryCar": "", "QryTec_Name": "", "QryTec_Per_No": "",
+        "txbStoreAddr": "", "txbBoss": "", "txbTel": "",
+        "txbOperatingAddr": "", "bntSubmit": "開始查詢",
+        "txbIsUserView": "", "SortCmd": "",
+    }
+    list_html = post_and_decode(session, data)
+    return BeautifulSoup(list_html, "html.parser")
+
+
+def _navigate_to_page(session, current_soup, target_page):
+    """Navigate from page 1 to target_page by following pagination links."""
+    for p in range(2, target_page + 1):
+        page_links = get_page_links(current_soup)
+        target_link = next((pl for pl in page_links if pl["page"] == str(p)), None)
+        if not target_link:
+            target_link = next((pl for pl in page_links if pl["page"] == "..."), None)
+        if not target_link:
+            return None
+        fields = extract_asp_fields(current_soup)
+        nav_data = {
+            **fields,
+            "__EVENTTARGET": target_link["target"],
+            "__EVENTARGUMENT": target_link["arg"],
+            "Hid_PType": "Low", "Area": "0",
+            "txbIsUserView": "", "SortCmd": "",
+        }
+        nav_html = post_and_decode(session, nav_data)
+        current_soup = BeautifulSoup(nav_html, "html.parser")
+    return current_soup
+
+
+def _recover(session, stype, page_num):
+    """Re-establish session and navigate back to the given page."""
+    try:
+        session = get_session()
+        current_soup = _submit_search(session, stype)
+        if page_num > 1:
+            current_soup = _navigate_to_page(session, current_soup, page_num)
+        return session, current_soup
+    except Exception as e:
+        print(f"    Recovery error: {e}")
+        return session, None
+
+
 def get_list_records(soup):
     """Extract control numbers and postback info from a list page."""
     table = soup.find("table", id="dtgQryLevel1")
@@ -127,47 +207,9 @@ def crawl_type(stype, base_dir):
 
     session = get_session()
 
-    # Get search page
-    print("Loading search page...")
-    resp = session.get(BASE_URL, timeout=30)
-    resp.encoding = "big5"
-    search_soup = BeautifulSoup(resp.text, "html.parser")
-
-    # Submit search
     print(f"Submitting search for {stype}...")
-    fields = extract_asp_fields(search_soup)
-    data = {
-        **fields,
-        "Hid_PType": "Low",
-        "Area": "0",
-        "QrySType": stype,
-        "dplGrade": "",
-        "QrySNo": "",
-        "QrySName": "",
-        "HiddenField1": "",
-        "txbAddr": "",
-        "dplTreMethod": "",
-        "QryWasteMidNo": "",
-        "QryWasteMidName": "",
-        "QryWasteNo": "",
-        "QryWasteName": "",
-        "ddlOverDate": "",
-        "IssueStartDate": "",
-        "IssueEndDate": "",
-        "QryCar": "",
-        "QryTec_Name": "",
-        "QryTec_Per_No": "",
-        "txbStoreAddr": "",
-        "txbBoss": "",
-        "txbTel": "",
-        "txbOperatingAddr": "",
-        "bntSubmit": "開始查詢",
-        "txbIsUserView": "",
-        "SortCmd": "",
-    }
-    list_html = post_and_decode(session, data)
-    save_html(raw_dir, "list_p1.html", list_html)
-    current_soup = BeautifulSoup(list_html, "html.parser")
+    current_soup = _submit_search(session, stype)
+    save_html(raw_dir, "list_p1.html", str(current_soup))
 
     page_num = 1
 
@@ -175,138 +217,64 @@ def crawl_type(stype, base_dir):
         records = get_list_records(current_soup)
         print(f"  Page {page_num}: {len(records)} records")
 
-        for i, rec in enumerate(records):
-            control_no = rec["control_no"]
-            detail_file = f"detail_{control_no}.html"
-            detail_path = os.path.join(raw_dir, detail_file)
+        # Check if all records on this page are cached
+        missing = [r for r in records
+                   if not os.path.exists(os.path.join(raw_dir, f"detail_{r['control_no']}.html"))]
 
-            if os.path.exists(detail_path):
-                print(f"    [{i+1}/{len(records)}] {control_no} cached, skip")
-                # Still need to navigate: fetch detail then go back
-                fields = extract_asp_fields(current_soup)
-                detail_data = {
-                    **fields,
-                    "__EVENTTARGET": rec["postback_target"],
-                    "__EVENTARGUMENT": rec["postback_arg"],
-                    "Hid_PType": "Low",
-                    "Area": "0",
-                    "txbIsUserView": "",
-                    "SortCmd": "",
-                }
-                detail_html = post_and_decode(session, detail_data)
-                detail_soup = BeautifulSoup(detail_html, "html.parser")
+        if not missing:
+            cached = [r["control_no"] for r in records]
+            print(f"    All {len(records)} cached, skip page")
+        else:
+            print(f"    {len(records) - len(missing)} cached, {len(missing)} to fetch")
 
-                # Go back
-                back_target = "lkbReturnA"
-                for link in detail_soup.find_all("a"):
-                    href = link.get("href", "")
-                    m = re.search(r"__doPostBack\('(lkbReturnA|lnkGoBack)','([^']*)'\)", href)
-                    if m:
-                        back_target = m.group(1)
-                        break
+            for i, rec in enumerate(records):
+                control_no = rec["control_no"]
+                detail_file = f"detail_{control_no}.html"
+                detail_path = os.path.join(raw_dir, detail_file)
 
-                fields = extract_asp_fields(detail_soup)
-                back_data = {
-                    **fields,
-                    "__EVENTTARGET": back_target,
-                    "__EVENTARGUMENT": "",
-                    "Hid_PType": "Low",
-                    "Area": "0",
-                    "txbIsUserView": "",
-                    "SortCmd": "",
-                }
-                back_html = post_and_decode(session, back_data)
-                current_soup = BeautifulSoup(back_html, "html.parser")
-                time.sleep(0.3)
-                continue
-
-            print(f"    [{i+1}/{len(records)}] Fetching {control_no}...", end=" ")
-            sys.stdout.flush()
-
-            try:
-                fields = extract_asp_fields(current_soup)
-                detail_data = {
-                    **fields,
-                    "__EVENTTARGET": rec["postback_target"],
-                    "__EVENTARGUMENT": rec["postback_arg"],
-                    "Hid_PType": "Low",
-                    "Area": "0",
-                    "txbIsUserView": "",
-                    "SortCmd": "",
-                }
-                detail_html = post_and_decode(session, detail_data)
-                save_html(raw_dir, detail_file, detail_html)
-                detail_soup = BeautifulSoup(detail_html, "html.parser")
-
-                # Go back to list
-                back_target = "lkbReturnA"
-                for link in detail_soup.find_all("a"):
-                    href = link.get("href", "")
-                    m = re.search(r"__doPostBack\('(lkbReturnA|lnkGoBack)','([^']*)'\)", href)
-                    if m:
-                        back_target = m.group(1)
-                        break
-
-                fields = extract_asp_fields(detail_soup)
-                back_data = {
-                    **fields,
-                    "__EVENTTARGET": back_target,
-                    "__EVENTARGUMENT": "",
-                    "Hid_PType": "Low",
-                    "Area": "0",
-                    "txbIsUserView": "",
-                    "SortCmd": "",
-                }
-                back_html = post_and_decode(session, back_data)
-                current_soup = BeautifulSoup(back_html, "html.parser")
-                print("OK")
-            except Exception as e:
-                print(f"ERROR: {e}")
-                try:
-                    session = get_session()
-                    resp = session.get(BASE_URL, timeout=30)
-                    resp.encoding = "big5"
-                    search_soup = BeautifulSoup(resp.text, "html.parser")
-                    fields = extract_asp_fields(search_soup)
-                    submit_data = {
+                if os.path.exists(detail_path):
+                    # Must still navigate to keep ASP.NET state in sync
+                    fields = extract_asp_fields(current_soup)
+                    detail_data = {
                         **fields,
-                        "Hid_PType": "Low",
-                        "Area": "0",
-                        "QrySType": stype,
-                        "dplGrade": "", "QrySNo": "", "QrySName": "",
-                        "HiddenField1": "", "txbAddr": "", "dplTreMethod": "",
-                        "QryWasteMidNo": "", "QryWasteMidName": "",
-                        "QryWasteNo": "", "QryWasteName": "",
-                        "ddlOverDate": "", "IssueStartDate": "", "IssueEndDate": "",
-                        "QryCar": "", "QryTec_Name": "", "QryTec_Per_No": "",
-                        "txbStoreAddr": "", "txbBoss": "", "txbTel": "",
-                        "txbOperatingAddr": "", "bntSubmit": "開始查詢",
+                        "__EVENTTARGET": rec["postback_target"],
+                        "__EVENTARGUMENT": rec["postback_arg"],
+                        "Hid_PType": "Low", "Area": "0",
                         "txbIsUserView": "", "SortCmd": "",
                     }
-                    list_html = post_and_decode(session, submit_data)
-                    current_soup = BeautifulSoup(list_html, "html.parser")
-                    # Navigate to current page
-                    for p in range(2, page_num + 1):
-                        page_links = get_page_links(current_soup)
-                        target_link = next((pl for pl in page_links if pl["page"] == str(p)), None)
-                        if not target_link:
-                            target_link = next((pl for pl in page_links if pl["page"] == "..."), None)
-                        if target_link:
-                            fields = extract_asp_fields(current_soup)
-                            nav_data = {
-                                **fields,
-                                "__EVENTTARGET": target_link["target"],
-                                "__EVENTARGUMENT": target_link["arg"],
-                                "Hid_PType": "Low", "Area": "0",
-                                "txbIsUserView": "", "SortCmd": "",
-                            }
-                            nav_html = post_and_decode(session, nav_data)
-                            current_soup = BeautifulSoup(nav_html, "html.parser")
-                    print(f"    Recovered session, skipping {control_no}")
-                except Exception as e2:
-                    print(f"    Recovery failed: {e2}")
+                    detail_html = post_and_decode(session, detail_data)
+                    detail_soup = BeautifulSoup(detail_html, "html.parser")
+                    current_soup = _go_back(session, detail_soup)
+                    time.sleep(0.3)
+                    continue
 
-            time.sleep(0.5)
+                print(f"    [{i+1}/{len(records)}] Fetching {control_no}...", end=" ")
+                sys.stdout.flush()
+
+                try:
+                    fields = extract_asp_fields(current_soup)
+                    detail_data = {
+                        **fields,
+                        "__EVENTTARGET": rec["postback_target"],
+                        "__EVENTARGUMENT": rec["postback_arg"],
+                        "Hid_PType": "Low", "Area": "0",
+                        "txbIsUserView": "", "SortCmd": "",
+                    }
+                    detail_html = post_and_decode(session, detail_data)
+                    save_html(raw_dir, detail_file, detail_html)
+                    detail_soup = BeautifulSoup(detail_html, "html.parser")
+                    current_soup = _go_back(session, detail_soup)
+                    print("OK")
+                except Exception as e:
+                    print(f"ERROR: {e}")
+                    session, current_soup = _recover(session, stype, page_num)
+                    if current_soup:
+                        print(f"    Recovered, skipping {control_no}")
+                    else:
+                        print(f"    Recovery failed, aborting")
+                        return
+
+                time.sleep(0.5)
 
         # Navigate to next page
         page_links = get_page_links(current_soup)

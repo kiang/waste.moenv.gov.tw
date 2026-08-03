@@ -270,8 +270,6 @@ def parse_detail_r2(soup):
 
 
 def parse_waste_tables(soup, stype):
-    waste_entries = []
-
     waste_tables = []
     for table in soup.find_all("table"):
         table_text = table.get_text()
@@ -290,66 +288,138 @@ def parse_waste_tables(soup, stype):
                 waste_tables.append(table)
                 break
 
+    if stype == "R1":
+        return _parse_waste_r1(waste_tables)
+    else:
+        return _parse_waste_r3(waste_tables)
+
+
+def _parse_waste_r1(waste_tables):
+    results = []
+
     for table in waste_tables:
-        for row in table.find_all("tr"):
+        rows = table.find_all("tr")
+
+        # Find the summary row (starts with digit, has many cells)
+        for row in rows:
             cells = row.find_all("td")
-            if len(cells) < 4:
-                continue
-
             cell_texts = [td.get_text(strip=True) for td in cells]
-            if not cell_texts[0].isdigit():
+            if len(cells) < 4 or not cell_texts[0].isdigit():
                 continue
 
-            entry = {"項目": cell_texts[0]}
+            item_no = cell_texts[0]
+            codes = []
+            qty = ""
+            vehicles = []
 
-            if stype == "R1":
+            for ct in cell_texts[1:]:
+                if "總量" in ct:
+                    qty_m = re.search(r"([\d,.]+)", ct)
+                    if qty_m:
+                        qty = qty_m.group(1)
+
+            for ct in cell_texts[1:]:
+                if re.match(r"[A-Z0-9]{2,4}-[A-Z0-9]{2,6}$", ct):
+                    vehicles.append(ct)
+
+            break
+        else:
+            continue
+
+        # Parse individual code/name rows (2-cell rows)
+        for row in rows:
+            cells = row.find_all("td")
+            if len(cells) != 2:
+                continue
+            code_text = cells[0].get_text(strip=True)
+            name_text = cells[1].get_text(strip=True)
+            if re.match(r"[A-Z]-\d{4}", code_text) and name_text:
+                codes.append({"代碼": code_text, "名稱": name_text})
+
+        # If no 2-cell rows found, parse from the summary row
+        if not codes:
+            for row in rows:
+                cells = row.find_all("td")
+                cell_texts = [td.get_text(strip=True) for td in cells]
+                if len(cells) >= 4 and cell_texts[0].isdigit():
+                    i = 1
+                    while i < len(cell_texts) - 1:
+                        if re.match(r"[A-Z]-\d{4}$", cell_texts[i]):
+                            name = cell_texts[i + 1] if not re.match(r"[A-Z]-\d{4}", cell_texts[i + 1]) else ""
+                            codes.append({"代碼": cell_texts[i], "名稱": name})
+                            i += 2 if name else 1
+                        else:
+                            i += 1
+                    break
+
+        results.append({
+            "項目": item_no,
+            "廢棄物": codes,
+            "許可量_公噸_每月": qty,
+            "清除車輛": list(set(vehicles)),
+        })
+
+    return results
+
+
+def _parse_waste_r3(waste_tables):
+    results = []
+
+    for table in waste_tables:
+        rows = table.find_all("tr")
+
+        for row in rows:
+            cells = row.find_all("td")
+            cell_texts = [td.get_text(strip=True) for td in cells]
+            if len(cells) < 4 or not cell_texts[0].isdigit():
+                continue
+
+            item_no = cell_texts[0]
+            codes = []
+            qty = ""
+            treatment = ""
+
+            # Parse individual code/name rows
+            for r2 in rows:
+                c2 = r2.find_all("td")
+                if len(c2) != 2:
+                    continue
+                code = c2[0].get_text(strip=True)
+                name = c2[1].get_text(strip=True)
+                if re.match(r"[A-Z]-\d{4}", code) and name:
+                    codes.append({"代碼": code, "名稱": name})
+
+            if not codes:
                 for ci, ct in enumerate(cell_texts[1:], 1):
-                    if re.match(r"[A-Z]-\d{4}", ct):
-                        entry["代碼"] = ct
-                        if ci + 1 < len(cell_texts) and not re.match(r"[A-Z]-\d{4}", cell_texts[ci + 1]):
-                            entry["名稱"] = cell_texts[ci + 1]
-                        break
+                    if re.match(r"[A-Z]-\d{4}$", ct):
+                        name = cell_texts[ci + 1] if ci + 1 < len(cell_texts) and not re.match(r"[A-Z]-\d{4}", cell_texts[ci + 1]) else ""
+                        codes.append({"代碼": ct, "名稱": name})
 
-                for ct in cell_texts:
-                    if "總量" in ct:
-                        qty_m = re.search(r"([\d,.]+)", ct)
-                        if qty_m:
-                            entry["許可量_公噸_每月"] = qty_m.group(1)
-                        break
+            for ct in cell_texts:
+                if "總量" in ct:
+                    qty_m = re.search(r"([\d,.]+)", ct)
+                    if qty_m:
+                        qty = qty_m.group(1)
+                    break
 
-                vehicles = []
-                for ct in cell_texts[1:]:
-                    if re.match(r"[A-Z0-9]{2,4}-[A-Z0-9]{2,6}$", ct):
-                        vehicles.append(ct)
-                if vehicles:
-                    entry["清除車輛"] = ",".join(set(vehicles))
+            treatment_keywords = ["處理", "掩埋", "焚化", "回收", "滅菌"]
+            for ct in cell_texts:
+                if any(k in ct for k in treatment_keywords) and "許可" not in ct and len(ct) < 20:
+                    treatment = ct
+                    break
 
-            elif stype == "R3":
-                for ci, ct in enumerate(cell_texts[1:], 1):
-                    if re.match(r"[A-Z]-\d{4}", ct):
-                        entry["代碼"] = ct
-                        if ci + 1 < len(cell_texts):
-                            next_text = cell_texts[ci + 1]
-                            if not re.match(r"[A-Z]-\d{4}", next_text) and "總量" not in next_text:
-                                entry["名稱"] = next_text
-                        break
+            entry = {
+                "項目": item_no,
+                "廢棄物": codes,
+                "許可量_公噸_每月": qty,
+            }
+            if treatment:
+                entry["處理方式"] = treatment
 
-                for ct in cell_texts:
-                    if "總量" in ct:
-                        qty_m = re.search(r"([\d,.]+)", ct)
-                        if qty_m:
-                            entry["許可量_公噸_每月"] = qty_m.group(1)
-                        break
+            results.append(entry)
+            break
 
-                treatment_keywords = ["處理", "掩埋", "焚化", "回收", "滅菌"]
-                for ct in cell_texts:
-                    if any(k in ct for k in treatment_keywords) and "許可" not in ct and len(ct) < 20:
-                        entry["處理方式"] = ct
-                        break
-
-            waste_entries.append(entry)
-
-    return waste_entries
+    return results
 
 
 def parse_type(stype, base_dir):
