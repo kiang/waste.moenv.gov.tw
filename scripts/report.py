@@ -84,35 +84,14 @@ def find_matching_facilities(all_data, code):
 def generate_report(code, all_data):
     matches = find_matching_facilities(all_data, code)
 
-    by_city = {}
-    for m in matches:
-        county = m["county"]
-        if county not in by_city:
-            by_city[county] = {
-                "county": county,
-                "facilities": [],
-                "total_capacity": 0,
-                "count": 0,
-            }
-        by_city[county]["facilities"].append({
-            "type": m["type"],
-            "type_label": TYPES[m["type"]],
-            "control_no": m["control_no"],
-            "name": m["name"],
-            "capacity": m["capacity"],
-        })
-        by_city[county]["count"] += 1
-        if m["capacity"] is not None:
-            by_city[county]["total_capacity"] += m["capacity"]
-
-    cities = sorted(by_city.values(), key=lambda c: -c["total_capacity"])
-
-    total_capacity = sum(c["total_capacity"] for c in cities)
-    total_count = sum(c["count"] for c in cities)
-
+    # Find waste name
     waste_name = ""
     for m in matches:
-        for stype, records in all_data.items():
+        if waste_name:
+            break
+        for records in all_data.values():
+            if waste_name:
+                break
             for r in records:
                 if r.get("管制編號") != m["control_no"]:
                     continue
@@ -123,22 +102,64 @@ def generate_report(code, all_data):
                             break
                     if waste_name:
                         break
-                if waste_name:
-                    break
-            if waste_name:
-                break
-        if waste_name:
-            break
 
-    report = {
+    # Group by city, then by type within each city
+    by_city = {}
+    for m in matches:
+        county = m["county"]
+        stype = m["type"]
+        if county not in by_city:
+            by_city[county] = {}
+        if stype not in by_city[county]:
+            by_city[county][stype] = []
+        by_city[county][stype].append({
+            "control_no": m["control_no"],
+            "name": m["name"],
+            "capacity": m["capacity"],
+        })
+
+    # Build city summaries
+    cities = []
+    for county, type_data in by_city.items():
+        city = {
+            "county": county,
+            "total_capacity": 0,
+            "count": 0,
+        }
+        for stype in ["R1", "R2", "R3"]:
+            facilities = type_data.get(stype, [])
+            type_capacity = sum(f["capacity"] for f in facilities if f["capacity"] is not None)
+            city[stype] = {
+                "label": TYPES[stype],
+                "count": len(facilities),
+                "total_capacity": type_capacity,
+                "facilities": facilities,
+            }
+            city["total_capacity"] += type_capacity
+            city["count"] += len(facilities)
+        cities.append(city)
+
+    cities.sort(key=lambda c: -c["total_capacity"])
+
+    # Type-level totals
+    type_totals = {}
+    for stype in ["R1", "R2", "R3"]:
+        type_count = sum(c[stype]["count"] for c in cities)
+        type_cap = sum(c[stype]["total_capacity"] for c in cities)
+        type_totals[stype] = {
+            "label": TYPES[stype],
+            "count": type_count,
+            "total_capacity": type_cap,
+        }
+
+    return {
         "code": code,
         "name": waste_name,
-        "total_facilities": total_count,
-        "total_capacity": total_capacity,
+        "total_facilities": sum(c["count"] for c in cities),
+        "total_capacity": sum(c["total_capacity"] for c in cities),
+        "type_totals": type_totals,
         "cities": cities,
     }
-
-    return report
 
 
 def main():
