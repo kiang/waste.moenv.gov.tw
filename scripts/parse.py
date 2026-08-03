@@ -489,7 +489,7 @@ def parse_type(stype, base_dir):
 
 
 def main():
-    base_dir = os.path.dirname(os.path.abspath(__file__))
+    base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     types_to_parse = sys.argv[1:] if len(sys.argv) > 1 else ["R1", "R2", "R3"]
 
     for stype in types_to_parse:
