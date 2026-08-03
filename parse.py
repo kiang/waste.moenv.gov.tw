@@ -470,17 +470,23 @@ def parse_type(stype, base_dir):
 
     print(f"  Parsed: {parsed}, Missing: {missing}")
 
-    output_file = os.path.join(base_dir, f"{stype}.json")
-    with open(output_file, "w", encoding="utf-8") as f:
-        json.dump({
-            "type": stype,
-            "label": label,
-            "crawled_count": len(all_records),
-            "parsed_count": parsed,
-            "records": all_records,
-        }, f, ensure_ascii=False, indent=2)
+    # Group records by county and save to data/{stype}/{county}.json
+    data_dir = os.path.join(base_dir, "data", stype)
+    os.makedirs(data_dir, exist_ok=True)
 
-    print(f"  Saved to {output_file}")
+    by_county = {}
+    for rec in all_records:
+        county = rec.get("縣市別", "其他")
+        if county not in by_county:
+            by_county[county] = []
+        by_county[county].append(rec)
+
+    for county, records in by_county.items():
+        county_file = os.path.join(data_dir, f"{county}.json")
+        with open(county_file, "w", encoding="utf-8") as f:
+            json.dump(records, f, ensure_ascii=False, indent=2)
+
+    print(f"  Saved {len(by_county)} county files to {data_dir}/")
 
 
 def main():
