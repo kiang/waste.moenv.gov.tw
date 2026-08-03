@@ -48,7 +48,7 @@ def extract_asp_fields(soup):
 
 def post_and_decode(session, data):
     resp = session.post(BASE_URL, data=data, timeout=60)
-    resp.encoding = "big5"
+    resp.encoding = "cp950"
     return resp.text
 
 
@@ -83,7 +83,7 @@ def _go_back(session, detail_soup):
 
 def _submit_search(session, stype):
     resp = session.get(BASE_URL, timeout=30)
-    resp.encoding = "big5"
+    resp.encoding = "cp950"
     search_soup = BeautifulSoup(resp.text, "html.parser")
     fields = extract_asp_fields(search_soup)
     data = {
