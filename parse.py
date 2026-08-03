@@ -436,17 +436,16 @@ def parse_type(stype, base_dir):
 
     # Parse all list pages to get record order
     all_records = []
-    page_num = 1
-    while True:
-        list_file = os.path.join(raw_dir, f"list_p{page_num}.html")
-        if not os.path.exists(list_file):
-            break
-
-        soup = load_html(list_file)
+    list_files = sorted(
+        [f for f in os.listdir(raw_dir) if f.startswith("list_p") and f.endswith(".html")],
+        key=lambda f: int(f.replace("list_p", "").replace(".html", ""))
+    )
+    for lf in list_files:
+        page_num = int(lf.replace("list_p", "").replace(".html", ""))
+        soup = load_html(os.path.join(raw_dir, lf))
         records = parse_list_page(soup, stype)
         print(f"  List page {page_num}: {len(records)} records")
         all_records.extend(records)
-        page_num += 1
 
     print(f"  Total list records: {len(all_records)}")
 

@@ -119,6 +119,9 @@ def _click_next_page(session, current_soup):
         found_current = False
         for child in children:
             if found_current and child.name == "a":
+                link_text = child.get_text(strip=True)
+                if link_text == "...":
+                    continue
                 href = child.get("href", "")
                 m = re.search(r"__doPostBack\('([^']+)','([^']*)'\)", href)
                 if m:
