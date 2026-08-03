@@ -103,25 +103,49 @@ def _submit_search(session, stype):
     return BeautifulSoup(list_html, "html.parser")
 
 
+def _click_next_page(session, current_soup):
+    """Click the next page link (the one right after the current page span)."""
+    table = current_soup.find("table", id="dtgQryLevel1")
+    if not table:
+        return None
+
+    for row in table.find_all("tr"):
+        cells = row.find_all("td")
+        if len(cells) != 1 or not cells[0].get("colspan"):
+            continue
+
+        pag_cell = cells[0]
+        children = list(pag_cell.children)
+        found_current = False
+        for child in children:
+            if found_current and child.name == "a":
+                href = child.get("href", "")
+                m = re.search(r"__doPostBack\('([^']+)','([^']*)'\)", href)
+                if m:
+                    fields = extract_asp_fields(current_soup)
+                    nav_data = {
+                        **fields,
+                        "__EVENTTARGET": m.group(1),
+                        "__EVENTARGUMENT": m.group(2),
+                        "Hid_PType": "Low", "Area": "0",
+                        "txbIsUserView": "", "SortCmd": "",
+                    }
+                    nav_html = post_and_decode(session, nav_data)
+                    return BeautifulSoup(nav_html, "html.parser")
+                return None
+            if child.name == "span":
+                found_current = True
+        break
+
+    return None
+
+
 def _navigate_to_page(session, current_soup, target_page):
-    """Navigate from page 1 to target_page by following pagination links."""
+    """Navigate from page 1 to target_page by clicking next page repeatedly."""
     for p in range(2, target_page + 1):
-        page_links = get_page_links(current_soup)
-        target_link = next((pl for pl in page_links if pl["page"] == str(p)), None)
-        if not target_link:
-            target_link = next((pl for pl in page_links if pl["page"] == "..."), None)
-        if not target_link:
+        current_soup = _click_next_page(session, current_soup)
+        if not current_soup:
             return None
-        fields = extract_asp_fields(current_soup)
-        nav_data = {
-            **fields,
-            "__EVENTTARGET": target_link["target"],
-            "__EVENTARGUMENT": target_link["arg"],
-            "Hid_PType": "Low", "Area": "0",
-            "txbIsUserView": "", "SortCmd": "",
-        }
-        nav_html = post_and_decode(session, nav_data)
-        current_soup = BeautifulSoup(nav_html, "html.parser")
     return current_soup
 
 
@@ -303,35 +327,18 @@ def crawl_type(stype, base_dir):
 
                 time.sleep(0.5)
 
-        # Navigate to next page
-        page_links = get_page_links(current_soup)
-        next_page = None
-        for pl in page_links:
-            if pl["page"] == str(page_num + 1):
-                next_page = pl
-                break
-            elif pl["page"] == "...":
-                next_page = pl
-                break
+        # Stop if this page had fewer than 25 records (last page)
+        if len(records) < 25:
+            break
 
-        if not next_page:
+        next_soup = _click_next_page(session, current_soup)
+        if not next_soup:
             break
 
         page_num += 1
         print(f"  Navigating to page {page_num}...")
-        fields = extract_asp_fields(current_soup)
-        nav_data = {
-            **fields,
-            "__EVENTTARGET": next_page["target"],
-            "__EVENTARGUMENT": next_page["arg"],
-            "Hid_PType": "Low",
-            "Area": "0",
-            "txbIsUserView": "",
-            "SortCmd": "",
-        }
-        list_html = post_and_decode(session, nav_data)
-        save_html(raw_dir, f"list_p{page_num}.html", list_html)
-        current_soup = BeautifulSoup(list_html, "html.parser")
+        save_html(raw_dir, f"list_p{page_num}.html", str(next_soup))
+        current_soup = next_soup
         time.sleep(0.5)
 
     print(f"\nDone crawling {stype}. Raw pages in {raw_dir}/")
