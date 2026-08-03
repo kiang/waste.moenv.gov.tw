@@ -50,7 +50,7 @@ def extract_asp_fields(soup):
 
 def get_search_page(session):
     resp = session.get(BASE_URL, timeout=30)
-    resp.encoding = resp.apparent_encoding or "big5"
+    resp.encoding = "big5"
     return BeautifulSoup(resp.text, "html.parser")
 
 
@@ -86,7 +86,7 @@ def submit_search(session, soup, stype):
         "SortCmd": "",
     }
     resp = session.post(BASE_URL, data=data, timeout=60)
-    resp.encoding = resp.apparent_encoding or "big5"
+    resp.encoding = "big5"
     return BeautifulSoup(resp.text, "html.parser")
 
 
@@ -144,11 +144,10 @@ def parse_list_page(soup):
             6: "總量_公噸_月",
             7: "處理費用",
             8: "允收標準",
-            9: "流程狀態",
-            10: "許可證下載",
+            9: "許可證下載",
         }
 
-        col_map = col_map_r3 if len(cell_texts) > 10 else col_map_r1r2
+        col_map = col_map_r3 if len(cell_texts) >= 10 else col_map_r1r2
         for idx, key in col_map.items():
             if idx < len(cell_texts):
                 val = cell_texts[idx]
@@ -204,7 +203,7 @@ def navigate_page(session, soup, target, arg=""):
         "SortCmd": "",
     }
     resp = session.post(BASE_URL, data=data, timeout=60)
-    resp.encoding = resp.apparent_encoding or "big5"
+    resp.encoding = "big5"
     return BeautifulSoup(resp.text, "html.parser")
 
 
@@ -484,7 +483,7 @@ def fetch_detail(session, soup, target, arg=""):
         "SortCmd": "",
     }
     resp = session.post(BASE_URL, data=data, timeout=60)
-    resp.encoding = resp.apparent_encoding or "big5"
+    resp.encoding = "big5"
     return BeautifulSoup(resp.text, "html.parser")
 
 
