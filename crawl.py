@@ -103,6 +103,19 @@ def _submit_search(session, stype):
     return BeautifulSoup(list_html, "html.parser")
 
 
+def _do_postback(session, soup, target, arg):
+    fields = extract_asp_fields(soup)
+    nav_data = {
+        **fields,
+        "__EVENTTARGET": target,
+        "__EVENTARGUMENT": arg,
+        "Hid_PType": "Low", "Area": "0",
+        "txbIsUserView": "", "SortCmd": "",
+    }
+    nav_html = post_and_decode(session, nav_data)
+    return BeautifulSoup(nav_html, "html.parser")
+
+
 def _click_next_page(session, current_soup):
     """Click the next page link (the one right after the current page span)."""
     table = current_soup.find("table", id="dtgQryLevel1")
@@ -117,27 +130,30 @@ def _click_next_page(session, current_soup):
         pag_cell = cells[0]
         children = list(pag_cell.children)
         found_current = False
+        dots_link = None
         for child in children:
             if found_current and child.name == "a":
                 link_text = child.get_text(strip=True)
                 if link_text == "...":
+                    dots_link = child
                     continue
                 href = child.get("href", "")
                 m = re.search(r"__doPostBack\('([^']+)','([^']*)'\)", href)
                 if m:
-                    fields = extract_asp_fields(current_soup)
-                    nav_data = {
-                        **fields,
-                        "__EVENTTARGET": m.group(1),
-                        "__EVENTARGUMENT": m.group(2),
-                        "Hid_PType": "Low", "Area": "0",
-                        "txbIsUserView": "", "SortCmd": "",
-                    }
-                    nav_html = post_and_decode(session, nav_data)
-                    return BeautifulSoup(nav_html, "html.parser")
+                    return _do_postback(session, current_soup, m.group(1), m.group(2))
                 return None
             if child.name == "span":
                 found_current = True
+
+        # Current span was the last numbered slot; click "..." to load
+        # the next slot group, then click its first numbered link
+        if dots_link:
+            href = dots_link.get("href", "")
+            m = re.search(r"__doPostBack\('([^']+)','([^']*)'\)", href)
+            if m:
+                next_group = _do_postback(session, current_soup, m.group(1), m.group(2))
+                if next_group:
+                    return _click_next_page(session, next_group)
         break
 
     return None
