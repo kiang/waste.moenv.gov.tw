@@ -357,14 +357,63 @@ def crawl_type(stype, base_dir):
         if len(records) < 25:
             break
 
-        next_soup = _click_next_page(session, current_soup)
-        if not next_soup:
-            break
+        # Scan ahead: find the next page that needs work
+        # Look through cached list files; skip pages where all details exist.
+        # A missing list file means we need to fetch that page.
+        next_page = page_num + 1
+        skipped = 0
+        max_page = max(
+            (int(f.replace("list_p", "").replace(".html", ""))
+             for f in os.listdir(raw_dir)
+             if f.startswith("list_p") and f.endswith(".html")),
+            default=page_num
+        )
 
-        page_num += 1
-        print(f"  Navigating to page {page_num}...")
-        save_html(raw_dir, f"list_p{page_num}.html", str(next_soup))
-        current_soup = next_soup
+        while next_page <= max_page:
+            lf = os.path.join(raw_dir, f"list_p{next_page}.html")
+            if not os.path.exists(lf):
+                break
+            with open(lf, "r", encoding="utf-8") as f:
+                cached_soup = BeautifulSoup(f.read(), "html.parser")
+            cached_records = get_list_records(cached_soup)
+            if not cached_records:
+                break
+            all_cached = all(
+                os.path.exists(os.path.join(raw_dir, f"detail_{r['control_no']}.html"))
+                for r in cached_records
+            )
+            if not all_cached:
+                break
+            skipped += 1
+            next_page += 1
+
+        # If we scanned past max_page, everything is done
+        if next_page > max_page and skipped > 0:
+            lf_last = os.path.join(raw_dir, f"list_p{max_page}.html")
+            if os.path.exists(lf_last):
+                with open(lf_last, "r", encoding="utf-8") as f:
+                    last_soup = BeautifulSoup(f.read(), "html.parser")
+                last_records = get_list_records(last_soup)
+                if last_records and len(last_records) < 25:
+                    print(f"  Pages {page_num + 1}-{max_page} fully cached, all done!")
+                    break
+
+        if skipped > 0:
+            print(f"  Pages {page_num + 1}-{page_num + skipped} fully cached, jumping to page {next_page}...")
+            session = get_session()
+            current_soup = _submit_search(session, stype)
+            current_soup = _navigate_to_page(session, current_soup, next_page)
+            if not current_soup:
+                break
+            page_num = next_page
+        else:
+            next_soup = _click_next_page(session, current_soup)
+            if not next_soup:
+                break
+            page_num += 1
+            current_soup = next_soup
+
+        save_html(raw_dir, f"list_p{page_num}.html", str(current_soup))
         time.sleep(0.5)
 
     print(f"\nDone crawling {stype}. Raw pages in {raw_dir}/")
