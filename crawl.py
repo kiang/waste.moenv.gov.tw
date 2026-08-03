@@ -207,11 +207,39 @@ def crawl_type(stype, base_dir):
 
     session = get_session()
 
+    # Scan cached list pages to find the first page needing work
+    start_page = 1
+    p = 1
+    while True:
+        list_file = os.path.join(raw_dir, f"list_p{p}.html")
+        if not os.path.exists(list_file):
+            break
+        with open(list_file, "r", encoding="utf-8") as f:
+            cached_soup = BeautifulSoup(f.read(), "html.parser")
+        cached_records = get_list_records(cached_soup)
+        if not cached_records:
+            break
+        all_cached = all(
+            os.path.exists(os.path.join(raw_dir, f"detail_{r['control_no']}.html"))
+            for r in cached_records
+        )
+        if not all_cached:
+            break
+        start_page = p + 1
+        p += 1
+
     print(f"Submitting search for {stype}...")
     current_soup = _submit_search(session, stype)
     save_html(raw_dir, "list_p1.html", str(current_soup))
 
-    page_num = 1
+    if start_page > 1:
+        print(f"  Pages 1-{start_page - 1} fully cached, jumping to page {start_page}...")
+        current_soup = _navigate_to_page(session, current_soup, start_page)
+        if not current_soup:
+            print("  All pages done!")
+            return
+
+    page_num = start_page
 
     while True:
         records = get_list_records(current_soup)
@@ -222,7 +250,6 @@ def crawl_type(stype, base_dir):
                    if not os.path.exists(os.path.join(raw_dir, f"detail_{r['control_no']}.html"))]
 
         if not missing:
-            cached = [r["control_no"] for r in records]
             print(f"    All {len(records)} cached, skip page")
         else:
             print(f"    {len(records) - len(missing)} cached, {len(missing)} to fetch")
